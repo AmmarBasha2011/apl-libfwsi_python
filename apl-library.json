@@ -1,20 +1,20 @@
 {
-  "name": "libfwsi_python",
-  "package": "libfwsi-python",
-  "version": "1.0.0",
-  "title": "مكتبة libfwsi_python — مكتبة pyfwsi للغة APL للغة APL",
-  "description": "مكتبة pyfwsi للغة APL. كلمات عربية للغة APL تلف حزمة pyfwsi.",
-  "entry": "libfwsi_python_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "libfwsi-python"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "libfwsi_python"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-libfwsi_python"
+ "name": "libfwsi_python",
+ "package": "libfwsi-python",
+ "version": "1.0.0",
+ "title": "مكتبة libfwsi_python للغة APL",
+ "description": "مكتبة pyfwsi للغة APL. كلمات عربية للغة APL تلف حزمة pyfwsi.",
+ "entry": "libfwsi_python_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "libfwsi-python"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "libfwsi_python"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-libfwsi_python"
 }
